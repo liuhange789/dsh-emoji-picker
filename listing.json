@@ -1,0 +1,19 @@
+{
+  "name": "dsh-emoji-picker",
+  "displayName": { "en": "Emoji Picker", "zh": "表情符号选择器" },
+  "tagline": {
+    "en": "Find the right emoji by English or Chinese keyword — and keep your recent picks handy.",
+    "zh": "用中英文关键词找表情，一键插入，最近使用随手可查"
+  },
+  "description": {
+    "en": "Emoji picker inside the chat: 150+ emojis in 10 categories (smileys, gestures, hearts, animals, food, activity, travel, objects, work, symbols), English/Chinese keyword search, one-call insert by character/name/Chinese name, and a recently-used list (max 20) stored in <workspace>/.dsh/emoji-picker/recent.json. No config, no API key.",
+    "zh": "对话内表情选择器：10 个分类（表情与脸、手势与人物、爱心与情感、动物与自然、食物与饮品、运动与活动、旅行与地点、物品与科技、办公与学习、符号与标记）共 150+ 表情，支持中英文关键词搜索、按字符/英文名/中文名一键插入，最近使用最多 20 个（存于 <工作区>/.dsh/emoji-picker/recent.json）。零配置、零密钥。"
+  },
+  "tags": ["dsh", "emoji", "picker", "fun", "search", "tools"],
+  "tools": ["emoji_search", "emoji_insert", "emoji_recent"],
+  "commands": ["emoji"],
+  "install": "dsh plugin --profile web add dsh-emoji-picker",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
