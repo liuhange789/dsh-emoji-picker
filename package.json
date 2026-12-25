@@ -1,15 +1,25 @@
 {
   "name": "dsh-emoji-picker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Emoji picker inside the chat: 150+ emojis in 10 categories, English/Chinese keyword search, one-call insert and a recently-used list (max 20). No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "emoji", "picker", "表情", "表情符号", "搜索"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "emoji",
+    "picker",
+    "表情",
+    "表情符号",
+    "搜索"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +33,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +61,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
